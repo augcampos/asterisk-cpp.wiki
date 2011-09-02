@@ -1,3 +1,3 @@
 Welcome to the asterisk-cpp wiki!
 
-1. [Example](Examples)
+1. [Examples](Examples)
