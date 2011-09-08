@@ -19,4 +19,5 @@
 
 **[Linker options]**
 
-g++  -o "TesteCpp"  ./src/TesteCpp.o libasterisk-cpp.so -lboost_thread -lboost_date_time -lboost_regex -llog4cplus -lssl
+    g++ -c TesteCpp.cpp -I.
+    g++  -o "TT"  ./TesteCpp.o  ./libasterisk-cpp.so -lboost_thread -lboost_date_time -lboost_regex -llog4cplus -lssl
