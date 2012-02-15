@@ -6,8 +6,13 @@
     #include "asteriskcpp/manager/ManagerConnection.h"
     
     using namespace asteriskcpp;
+    void eventCallback(ManagerEvent* me) {
+        std::cout << std::endl << "TEST:EVENT" << me->toLog() << std::endl;
+    } 
+
     int main() {
         ManagerConnection mc;
+        mc.addEventCallback(&eventCallback); // add event listener
         if (mc.connect("192.168.1.6")) {
             if (mc.login("admin", "zzz")) {
                 mc.logoff();
@@ -15,7 +20,7 @@
         }
         mc.disconnect();
         return (0);
-    }
+     }
 
 **[Linker options]**
 
