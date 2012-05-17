@@ -1,6 +1,6 @@
 **[Dependencies]**
 
-    sudo apt-get install liblog4cplus-dev libssl-dev libboost-thread-dev
+    sudo apt-get install liblog4cplus-dev libssl-dev libboost-thread-dev libboost-regex-dev
 
 **[Example 1]**
 
