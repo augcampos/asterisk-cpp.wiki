@@ -28,5 +28,5 @@
 
 **[Linker options]**
 
-    g++ -c TesteCpp.cpp -I.
-    g++  -o "TT"  ./TesteCpp.o  ./libasterisk-cpp.so -lboost_thread -lboost_date_time -lboost_regex -llog4cplus -lssl
+    g++ -I/home/augcampos/git/asterisk-cpp/asterisk-cpp -O0 -g3 -Wall -fpermissive  -c -fmessage-length=0 -o TestCpp.o TesteCpp
+    g++ -L/home/augcampos/git/asterisk-cpp/asterisk-cpp/Debug -o Asterisk-cpp-test TestCpp.o -lasterisk-cpp
