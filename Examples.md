@@ -1,3 +1,7 @@
+**[Dependencies]**
+
+    sudo apt-get install liblog4cplus-dev libssl-dev libboost-thread-dev
+
 **[Example 1]**
 
     //TesteCpp.cpp
