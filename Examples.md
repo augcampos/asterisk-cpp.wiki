@@ -4,7 +4,7 @@
 
 **[Library Build]**
 
-    (goto astetiskcpp base dir)
+    (goto asteriskcpp base dir)
     aclocal && autoconf && automake -a && ./configure
     make
     sudo make install
