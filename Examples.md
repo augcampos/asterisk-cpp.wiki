@@ -2,6 +2,13 @@
 
     sudo apt-get install liblog4cplus-dev libssl-dev libboost-thread-dev libboost-regex-dev
 
+**[Library Build]**
+
+    (goto base astetiskcpp base dir)
+    aclocal && autoconf && automake -a && ./configure
+    make
+    sudo make install
+
 **[Example 1]**
 
     //TesteCpp.cpp
@@ -26,7 +33,6 @@
         return (0);
      }
 
-**[Linker options]**
+**[build example]**
 
-    g++ -I/home/augcampos/git/asterisk-cpp/asterisk-cpp -O0 -g3 -Wall -fpermissive  -c -fmessage-length=0 -o TestCpp.o TesteCpp
-    g++ -L/home/augcampos/git/asterisk-cpp/asterisk-cpp/Debug -o Asterisk-cpp-test TestCpp.o -lasterisk-cpp
+    g++ Test.cpp -o tt -lasteriskcpp
