@@ -5,7 +5,7 @@
 **[Library Build]**
 
     (goto asteriskcpp base dir)
-    aclocal && autoconf && automake -a && ./configure
+    aclocal ; autoheader; automake -a -c; libtoolize --force --copy; autoconf; ./configure
     make
     sudo make install
 
