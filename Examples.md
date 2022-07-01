@@ -36,4 +36,4 @@
 
 **[build example]**
 
-    g++ Test.cpp -o tt -lasteriskcpp
+    g++ Test.cpp -o tt -L/usr/local/lib/ -lasteriskcpp -lpthread
